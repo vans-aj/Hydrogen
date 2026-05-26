@@ -1,0 +1,3 @@
+/hydro/build/CMakeFiles/hydro.dir
+/hydro/build/CMakeFiles/edit_cache.dir
+/hydro/build/CMakeFiles/rebuild_cache.dir
